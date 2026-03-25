@@ -6,7 +6,7 @@ Date: 2026-03-25
 
 Author: Jan Zdráhal  
 ORCID: https://orcid.org/0009-0005-2012-1234  
-DOI: DOI_PENDING  
+DOI: https://doi.org/10.5281/zenodo.19211456  
 
 ---
 
@@ -106,7 +106,7 @@ Repository working versions may contain drafts that are not yet canonical.
 
 Canonical publication references:
 
-DOI: DOI_PENDING  
+DOI: https://doi.org/10.5281/zenodo.19211456  
 Repository: https://github.com/jan-zdrahal/minimal-core-model  
 Release tag: v1.0  
 
@@ -121,6 +121,13 @@ v1.1 — clarifications, wording improvements, examples
 v2.0 — changes affecting the formal model  
 
 Canonical versions are immutable once published.
+
+---
+
+## Related specification
+
+Computational Logic of Time (CLT) — Core Specification v1.0  
+DOI: https://doi.org/10.5281/zenodo.19083118  
 
 ---
 
